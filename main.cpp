@@ -39,20 +39,35 @@ void least_multiple() {
     (void)lcm;
 }
 
+void binomial_small() {
+    int n = 6, k = 2;
+    int result = 1;
+    for (int i = 1; i <= k; ++i) result = result * (n - k + i) / i;
+    (void)result;
+}
+
+void power_of_two() {
+    unsigned int n = 64u;
+    bool is_power = (n != 0u) && ((n & (n - 1u)) == 0u);
+    (void)is_power;
+}
+
 extern "C" int cobalt_willow();
-extern "C" void eager_vale();
-extern "C" void serene_grove();
-extern "C" void silver_beacon();
-extern "C" void noble_kite();
+extern "C" void quiet_meadow();
+extern "C" void prime_prism();
+extern "C" void misty_compass();
+extern "C" void misty_canyon();
 
 int main() {
     reverse_digits();
     sum_odds();
     collect_triples();
     least_multiple();
-    eager_vale();
-    serene_grove();
-    silver_beacon();
-    noble_kite();
+    binomial_small();
+    power_of_two();
+    quiet_meadow();
+    prime_prism();
+    misty_compass();
+    misty_canyon();
     return cobalt_willow();
 }
